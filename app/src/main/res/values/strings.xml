@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Cabinet Médecin</string>
+    <string name="title_secretary">Espace Secrétaire</string>
+    <string name="title_doctor">Espace Médecin</string>
+    <string name="add_patient">Ajouter un Patient</string>
+    <string name="patient_list">Liste des Patients</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="telephone">Téléphone (Adresse)</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit">Modifier</string>
+    <string name="prescribe">Prescrire</string>
+    <string name="ordonnance">Ordonnance</string>
+    <string name="medicament">Médicament</string>
+    <string name="dosage">Dosage</string>
+    <string name="frequence">Fréquence</string>
+    <string name="duree">Durée</string>
+    <string name="notes">Notes / Instructions</string>
+    <string name="new_ordonnance">+ Nouvelle Ordonnance</string>
+    <string name="select_patient">Sélectionner un Patient</string>
+</resources>
